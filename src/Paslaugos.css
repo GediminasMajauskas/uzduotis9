@@ -1,0 +1,13 @@
+.paslaugos-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.paslaugos-list {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
